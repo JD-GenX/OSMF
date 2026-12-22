@@ -69,7 +69,12 @@ A completed epoch is marked with a `_SUCCESS` file; the loop automatically resum
 
 ## 3. Data & Pretrained Weights
 
-The **Grouped Advertising Image Preference Dataset (GAIP)** and the pretrained weights are currently going through the company's internal open-source release process and **will be uploaded soon**. Stay tuned.
+The **Grouped Advertising Image Preference Dataset (GAIP)** is now publicly available.
+
+- **Download:** [JD Cloud Drive](http://box.jd.com/sharedInfo/2FA15B227050B0154786F0A019A42BD0)
+- **Access Code:** `9qdupp`
+
+
 
 ---
 
