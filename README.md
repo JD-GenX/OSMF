@@ -70,8 +70,6 @@ A completed epoch is marked with a `_SUCCESS` file; the loop automatically resum
 
 ### 3.1 Grouped Advertising Image Preference Dataset (GAIP)
 
-We release the **Grouped Advertising Image Preference Dataset (GAIP)** introduced in our CIKM 2026 paper, *One Size, Many Fits: Aligning Diverse Group-Wise Click Preferences in Large-Scale Advertising Image Generation*.
-
 GAIP is designed to facilitate research on group-wise preference modeling and preference alignment for advertising image generation. Each sample consists of a pair of advertising images from the same product group, annotated with their relative click-through rate (CTR) ranking, providing preference supervision derived from real-world user interactions.
 
 ### 3.2 Download
