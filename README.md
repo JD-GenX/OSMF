@@ -66,15 +66,33 @@ Each epoch runs the full Group-DPO pipeline end-to-end:
 A completed epoch is marked with a `_SUCCESS` file; the loop automatically resumes from the last successful epoch and retries abnormal epochs.
 
 ---
-
 ## 3. Data & Pretrained Weights
 
-The **Grouped Advertising Image Preference Dataset (GAIP)** is now publicly available.
+### 3.1 Grouped Advertising Image Preference Dataset (GAIP)
 
-- **Download:** [JD Cloud Drive](http://box.jd.com/sharedInfo/2FA15B227050B0154786F0A019A42BD0)
+We release the **Grouped Advertising Image Preference Dataset (GAIP)** introduced in our CIKM 2026 paper, *One Size, Many Fits: Aligning Diverse Group-Wise Click Preferences in Large-Scale Advertising Image Generation*.
+
+GAIP is designed to facilitate research on group-wise preference modeling and preference alignment for advertising image generation. Each sample consists of a pair of advertising images from the same product group, annotated with their relative click-through rate (CTR) ranking, providing preference supervision derived from real-world user interactions.
+
+### 3.2 Download
+
+The dataset is publicly available through the following link:
+
+- **Download Link:** [JD Cloud Drive](http://box.jd.com/sharedInfo/2FA15B227050B0154786F0A019A42BD0)
 - **Access Code:** `9qdupp`
 
+### 3.3 Dataset Structure
 
+The released dataset contains the following files:
+
+| File | Description |
+| --- | --- |
+| `rm.json` | Sample annotations, image paths, CTR-based preference labels, and associated features. |
+| `shard_000.zip` – `shard_007.zip` | Advertising images distributed across 8 compressed archives. |
+
+After extraction, each archive yields a `shard_xxx/` directory containing images named `{sku_id}_{hash}.png`.
+
+> **Note:** The `left_path` and `right_path` fields in `rm.json` are prefixed with `data/images/`, while the extracted images are stored under `shard_xxx/`. Please adjust the path prefix according to your local extraction directory before loading the dataset.
 
 ---
 
